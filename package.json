@@ -1,0 +1,8 @@
+{
+  "name": "galti-diary",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Galti Diary: AI mistake notebook for JEE/NEET aspirants (static site + Gemini API function)",
+  "engines": { "node": ">=18" }
+}
